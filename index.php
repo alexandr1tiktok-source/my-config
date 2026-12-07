@@ -2,7 +2,7 @@
 header('Content-Type: text/plain; charset=utf-8');
 
 // Отдаем только IP-адрес сервера
-$server_ip = "176.101.209.232"; 
+$server_ip = "213.110.109.183"; 
 
 echo $server_ip;
 ?>
