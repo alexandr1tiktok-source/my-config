@@ -1,8 +1,8 @@
 <?php
 header('Content-Type: text/plain; charset=utf-8');
 
-// Отдаем только IP-адрес сервера
-$server_ip = "213.110.109.183"; 
+// Формат: type|proxyHost|proxyPort|proxyUser|proxyPass|targetHost
+$config = "socks5|84.21.160.217|8000|QFK2vU|avTHg0|213.110.109.183";
 
-echo $server_ip;
+echo $config;
 ?>
