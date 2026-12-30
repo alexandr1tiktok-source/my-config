@@ -2,6 +2,6 @@
 header('Content-Type: text/plain; charset=utf-8');
 
 // Формат: type|proxyHost|proxyPort|proxyUser|proxyPass|targetHost
-$config = "socks5|31.58.18.153|6422|astgdfbx|byu1i70v8m2a|213.110.110.2"; //Прокси тунель
+$config = "socks5|31.58.180.153|6422|astgdfbx|byu1i70v8m2a|213.110.110.2"; //Прокси тунель
 echo $config;
 ?>
